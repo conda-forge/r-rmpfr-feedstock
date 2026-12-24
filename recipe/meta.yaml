@@ -3,7 +3,7 @@
 
 package:
   name: r-rmpfr
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 1f67af9baba9e9939db9757783b90caa6054035a0d27bbd07c8403b250294bd2
 
 build:
-  number: 1
+  number: 2
   rpaths:
     - lib/R/lib/
     - lib/
